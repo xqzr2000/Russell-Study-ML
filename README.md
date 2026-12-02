@@ -18,7 +18,7 @@ This repository collects my machine learning study notebooks, progress, and refl
 
 - Finish the 124M model and SST-5; park GPT-2 XL.
 - Rework the three 11-768 walkthrough notebooks, starting with A2 (it asks nothing of the reader yet, and A2 is my strongest data science story), and add a cloud-walker notebook.
-- Scout: finish Phase 4, then add task 4.7, a **requirements report** on Scout's postings (see [section 2](#2-turning-scouts-output-into-evidence)).
+- Scout: finish Phase 4, then Phase 5, a **requirements report** on Scout's postings, results by Mar 15 (see [section 2](#2-turning-scouts-output-into-evidence)).
 - Lab experience: fill in the private inventory of what I did, read my employment agreement, draft the resume bullets. No repo yet.
 
 ---
@@ -72,11 +72,20 @@ That isn't a reason to walk away from those jobs. It's a reason to plan.
 
 ### The plan
 
-1. **Scout task 4.7, a requirements report.** From the postings that have a description: years required (≤2, 3–4, 5+, and whether "related field" counts); how often each skill and tool appears; and which postings value lab, scientific or manufacturing experience. Rules only, zero tokens, like the rest of Scout. Only counts and rates go public; the postings stay on the box.
+1. **Scout Phase 5, a requirements report** ([plan](https://github.com/xqzr2000/russells-scout/blob/main/docs/phase5-plan.md)), results by Mar 15. From the postings that have a description: years required (≤2, 3–4, 5+, and whether "related field" counts); how often each skill and tool appears; and which postings value lab, scientific or manufacturing experience. Rules only, zero tokens, like the rest of Scout. Only counts and rates go public; the postings stay on the box.
 2. **A coverage grid**: frequent requirement × project or lab experience that shows it. The roadmap changes only where a frequent requirement has no evidence at all. No new projects just to tick boxes.
 3. **An evidence sheet**: each frequent requirement → my honest proof (a lab bullet, a `showcase/` folder, a notebook). It becomes my resume bullets and Jack's material.
 4. **The lab story.** A repo that rebuilds my lab data system on synthetic data, plus one piece of ML I'd add today, designed around the company's confidentiality: nothing copied, no names, no real data. Planning first (private); the repo is a candidate for Spider 2.0-Lite's flex slot, decided after the requirements report.
 5. **Refresh quarterly**, not continuously.
+
+### What Scout's data can and can't tell me (checked Dec 2)
+
+- **321 jobs so far, 130 with a description (40%).** Only job-board enrichment gives descriptions; WorkBC has none. That should grow to about 250 by mid-March (an estimate).
+- **Years and skills: enough data**, with rates good to about ±9 points. Splits by my labels are weaker (about ±14 points).
+- **Domain (lab, scientific, manufacturing): the weak spot.** Employers' own career sites, where those employers most likely post, almost never come with a description, and the title search may miss domain roles entirely. So **a low domain count is a lower bound, not proof that there's no demand.**
+- **How years are counted:** each job by its highest required minimum (ranges by their low end), with preferred years reported separately, plus flags for "related field / equivalent" and "degree substitute." I hand-check 30 jobs, and the rule has to match my reading on at least 27.
+
+**Open, to settle before March:** the Mar 29 flex decision (Spider 2.0-Lite or the lab repo) leans on the domain question, which Scout answers least well. Either (a) let it also rest on what Scout measures well, such as how many jobs accept "related field / equivalent" experience and how often SQL and data-quality work come up, or (b) treat the domain count as a lower bound and decide on judgement.
 
 ### Where it lives (decided Dec 2)
 
@@ -101,7 +110,7 @@ About 30 weeks × 3 hours ≈ 90 hours of BaseAgent sessions to June 30. Two ses
 | May 3 – Jun 30 | Deploy, monitor and A/B test (MLIP materials); Jack's recruiter side; public URL by June 30 | 8 | committed |
 | Jul – Aug | Buffer, public posts and a portfolio pass, before applications open | — | |
 
-Alongside the BaseAgent sessions: Scout Phase 4 (including the requirements report, task 4.7) and, in December, the lab inventory and resume bullets.
+Alongside the BaseAgent sessions: Scout Phase 4, then Phase 5 (the requirements report, results by Mar 15) and, in December, the lab inventory and resume bullets.
 
 Every task gets its own folder in [`showcase/`](https://github.com/xqzr2000/Russells_BaseAgent) in the BaseAgent repo: what the task was, what we built so the agent could do it, and the results, with a build log that links them all.
 
