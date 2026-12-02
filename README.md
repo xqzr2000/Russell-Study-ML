@@ -14,10 +14,12 @@ This repository collects my machine learning study notebooks, progress, and refl
 
 > Agent, please keep me on a plan!
 
-## 0. On my deck (Nov-24-2026)
+## 0. On my deck (Dec-02-2026)
 
 - Finish the 124M model and SST-5; park GPT-2 XL.
 - Rework the three 11-768 walkthrough notebooks, starting with A2 (it asks nothing of the reader yet, and A2 is my strongest data science story), and add a cloud-walker notebook.
+- Scout: finish Phase 4, then add task 4.7, a **requirements report** on Scout's postings (see [section 2](#2-turning-scouts-output-into-evidence)).
+- Lab experience: fill in the private inventory of what I did, read my employment agreement, draft the resume bullets. No repo yet.
 
 ---
 
@@ -52,7 +54,40 @@ Considered and not used: Stanford CS329Z covers RAG, memory and multi-agent syst
 
 Parked (July–August buffer or later): a chemistry dataset challenge, more Kaggle competitions, and a 17-645 course-pack pilot (Jack learning the course as skills).
 
-## 2. Order to fall 2027
+## 2. Turning Scout's output into evidence
+
+[Scout](https://github.com/xqzr2000/russells-scout) collects data science and ML postings in Vancouver every day. One requirement keeps coming up: **five years of experience**. I don't have any under a Data Scientist or MLE title.
+
+That isn't a reason to walk away from those jobs. It's a reason to plan.
+
+### The rule
+
+**I don't fabricate my resume.** I don't retitle old jobs or bend my past into the shape of a posting. Instead, I turn the requirements into work I can show and explain.
+
+### The 5-year requirement, honestly
+
+- **My lab years count as related experience.** I designed a lab's data operation: instrument data into SQL and the LIMS, automated analysis, and data-quality rules used every day. Many postings ask for experience "in data science, analytics *or a related field*." I describe that work accurately, in data vocabulary, without calling it data science.
+- **Projects prove the modern part** (ML, LLMs, agents, production), but they don't replace years at a hard screen. Projects show skills, judgement and initiative; my lab years answer the years question.
+- **Check the bar with data, not impressions.** I'm aiming at mid-level to senior roles, and 5+ years is often just the senior bar. Scout can tell me how many postings ask for less.
+
+### The plan
+
+1. **Scout task 4.7, a requirements report.** From the postings that have a description: years required (≤2, 3–4, 5+, and whether "related field" counts); how often each skill and tool appears; and which postings value lab, scientific or manufacturing experience. Rules only, zero tokens, like the rest of Scout. Only counts and rates go public; the postings stay on the box.
+2. **A coverage grid**: frequent requirement × project or lab experience that shows it. The roadmap changes only where a frequent requirement has no evidence at all. No new projects just to tick boxes.
+3. **An evidence sheet**: each frequent requirement → my honest proof (a lab bullet, a `showcase/` folder, a notebook). It becomes my resume bullets and Jack's material.
+4. **The lab story.** A repo that rebuilds my lab data system on synthetic data, plus one piece of ML I'd add today, designed around the company's confidentiality: nothing copied, no names, no real data. Planning first (private); the repo is a candidate for Spider 2.0-Lite's flex slot, decided after the requirements report.
+5. **Refresh quarterly**, not continuously.
+
+### Where it lives (decided Dec 2)
+
+- **In Scout**, not in a new repo: the postings and my labels are already in its database, and they must stay on the box.
+- **Not in BaseAgent, for now**: BaseAgent runs in Codespaces on the OpenAI API (the data would have to leave the box), and its queue is full until June.
+- **Later, a BaseAgent test**: once the data scientist can query SQL, ask it the report's questions and grade it against the rule-based answers. Parked until after DABStep and Spider.
+- **Scout's job stays narrow**: it finds jobs and reports on them. The building happens in the roadmap below.
+
+---
+
+## 3. Order to fall 2027
 
 About 30 weeks × 3 hours ≈ 90 hours of BaseAgent sessions to June 30. Two sessions a week go to the current task, one to my self-interview or to checking BaseAgent changes.
 
@@ -62,15 +97,17 @@ About 30 weeks × 3 hours ≈ 90 hours of BaseAgent sessions to June 30. Two ses
 | Nov 30 – Dec 13 | Close the card-classifier task: last harness fixes, one confirming run, its `showcase/` folder | 2 | committed |
 | Dec 14 – Jan 24 | Kaggle Playground Series (the tabular episode open then). Over the holidays the agent's benchmark batch runner gets built | 6 | committed |
 | Jan 25 – Mar 28 | DABStep: dev baseline → failure categories → skills → harness v2 → leaderboard submission | 9 | committed |
-| Mar 29 – May 2 | Spider 2.0-Lite, SQLite part | 5 | flex |
+| Mar 29 – May 2 | Spider 2.0-Lite, SQLite part (or the lab repo, decided after Scout's requirements report) | 5 | flex |
 | May 3 – Jun 30 | Deploy, monitor and A/B test (MLIP materials); Jack's recruiter side; public URL by June 30 | 8 | committed |
 | Jul – Aug | Buffer, public posts and a portfolio pass, before applications open | — | |
+
+Alongside the BaseAgent sessions: Scout Phase 4 (including the requirements report, task 4.7) and, in December, the lab inventory and resume bullets.
 
 Every task gets its own folder in [`showcase/`](https://github.com/xqzr2000/Russells_BaseAgent) in the BaseAgent repo: what the task was, what we built so the agent could do it, and the results, with a build log that links them all.
 
 ---
 
-## 3. "No, seriously, did you write the code?"
+## 4. "No, seriously, did you write the code?"
 
 Writing the core functions by hand would turn a six-week tour of the LLM and agent stack into six months on two or three functions. For a data science major aiming at a "do-it-all" role, **breadth plus judgement** beats being able to rebuild a GRPO trainer from memory. My TypeScript experience taught the same lesson: when I write everything myself in an unfamiliar area, one blocker stops the whole project.
 
