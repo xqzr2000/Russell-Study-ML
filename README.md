@@ -16,7 +16,7 @@ This repository collects my machine learning study notebooks, progress, and refl
 
 ## 0. On my deck (Dec-02-2026)
 
-- Finish the 124M model and SST-5; park GPT-2 XL.
+- Done (Dec 6): finished the 124M model and SST-5, so the CS336 repo is complete; GPT-2 XL (its Track 3) is paused.
 - Rework the three 11-768 walkthrough notebooks, starting with A2 (it asks nothing of the reader yet, and A2 is my strongest data science story), and add a cloud-walker notebook.
 - Scout: finish Phase 4, then Phase 5, a **requirements report** on Scout's postings, results by Mar 15 (see [section 2](#2-turning-scouts-output-into-evidence)).
 - Lab experience: fill in the private inventory of what I did, read my employment agreement, draft the resume bullets. No repo yet.
@@ -31,7 +31,7 @@ My four projects cover how an LLM is **made** (pretraining), **driven** (harness
 2. **Retrieval and memory.** None of them does RAG, embeddings or search. Most real agents need to find information before they reason over it.
 3. **Production.** I've used Docker and Modal, but haven't deployed a service, monitored it, or run an A/B test on it. A/B testing especially is core data science, and interviewers will ask about it.
 
-Lower priority: supervised fine-tuning or DPO (A3 used RL only), and multi-agent frameworks or MCP.
+Lower priority: supervised fine-tuning for generation, or DPO (A3 used RL only, and CS336's SST-5 experiment fine-tuned a classifier), and multi-agent frameworks or MCP.
 
 ### Assignments and projects that fill them
 
@@ -102,7 +102,7 @@ About 30 weeks × 3 hours ≈ 90 hours of BaseAgent sessions to June 30. Two ses
 
 | Dates | Task | Weeks | Status |
 | --- | --- | --- | --- |
-| Now (weeks) | Finish the 124M model and SST-5, rework the three 11-768 notebooks, build the cloud-walker notebook | — | committed |
+| Now (weeks) | Rework the three 11-768 notebooks, build the cloud-walker notebook (the 124M model and SST-5 are done, Dec 6) | — | committed |
 | Nov 30 – Dec 13 | Close the card-classifier task: last harness fixes, one confirming run, its `showcase/` folder | 2 | committed |
 | Dec 14 – Jan 24 | Kaggle Playground Series (the tabular episode open then). Over the holidays the agent's benchmark batch runner gets built | 6 | committed |
 | Jan 25 – Mar 28 | DABStep: dev baseline → failure categories → skills → harness v2 → leaderboard submission | 9 | committed |
