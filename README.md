@@ -37,9 +37,9 @@ Lower priority: supervised fine-tuning for generation, or DPO (A3 used RL only, 
 
 **1. Flagship: a data-analysis agent on a public benchmark.** This fills gaps 1 and 2 and reuses what I have: the A1 harness, the A2 evaluation skills, and the cloud setup. The agent is the data scientist in [Russell's BaseAgent](https://github.com/xqzr2000/Russells_BaseAgent), coordinated by Jack. Two targets:
 - **DABStep (committed):** a multistep data-analysis agent benchmark with 450 questions in easy and hard settings. It tests multi-step reasoning over mixed inputs: unstructured documents, lookup tables, and schema metadata. Iterate on the dev split locally, then submit to the leaderboard.
-- **Spider 2.0-Lite (flex):** a text-to-SQL benchmark with 547 realistic examples across BigQuery, Snowflake, and SQLite databases. Only the SQLite part (135 examples), so no cloud warehouse accounts are needed. Retrieval comes in naturally, because the agent has to find the right tables and columns. If time runs short, this is the first thing to shrink.
+- **Spider 2.0-Lite (committed, moved earlier):** a text-to-SQL benchmark with 547 realistic examples across BigQuery, Snowflake, and SQLite databases. Only the SQLite part (135 examples over 30 databases), so no cloud warehouse accounts are needed, and the gold results of all 135 are published, so every example can be scored locally (checked Dec 12). Retrieval comes in naturally, because the agent has to find the right tables and columns. DABStep finished early, so Spider gets its own slot from Jan 18. If time runs short, this is still the first thing to shrink.
 
-**2. Kaggle: one Playground Series competition.** Kaggle is the reputation a data science major is expected to have, so it stays in the plan. One live tabular competition with a real leaderboard, done well: a fixed CV split, a baseline, one idea per experiment with its CV score, and a final submission. The same agent does it with me (it runs the stages, I review and submit by hand), so it also tests the harness on a classic DS task before the benchmarks. It comes after the card-classifier task in BaseAgent, a Kaggle image dataset that I used to build up the agent's harness.
+**2. Kaggle: one Playground Series competition** *(dropped Dec 8: starting from the Kaggle page needs a browser, and browsing costs too many tokens on a paid API; the card classifier stays as the Kaggle work)*. Kaggle is the reputation a data science major is expected to have, so it stays in the plan. One live tabular competition with a real leaderboard, done well: a fixed CV split, a baseline, one idea per experiment with its CV score, and a final submission. The same agent does it with me (it runs the stages, I review and submit by hand), so it also tests the harness on a classic DS task before the benchmarks. It comes after the card-classifier task in BaseAgent, a Kaggle image dataset that I used to build up the agent's harness.
 
 **3. CMU 17-645, Machine Learning in Production.** This fills gap 3.
 - It covers building, deploying, assuring, and maintaining software products with machine-learned models, from classic ML to LLMs to AI agents. Slides and assignments are on GitHub under a Creative Commons license.
@@ -75,7 +75,7 @@ That isn't a reason to walk away from those jobs. It's a reason to plan.
 1. **Scout Phase 5, a requirements report** ([plan](https://github.com/xqzr2000/russells-scout/blob/main/docs/phase5-plan.md)), results by Mar 15. From the postings that have a description: years required (≤2, 3–4, 5+, and whether "related field" counts); how often each skill and tool appears; and which postings value lab, scientific or manufacturing experience. Rules only, zero tokens, like the rest of Scout. Only counts and rates go public; the postings stay on the box.
 2. **A coverage grid**: frequent requirement × project or lab experience that shows it. The roadmap changes only where a frequent requirement has no evidence at all. No new projects just to tick boxes.
 3. **An evidence sheet**: each frequent requirement → my honest proof (a lab bullet, a `showcase/` folder, a notebook). It becomes my resume bullets and Jack's material.
-4. **The lab story.** A repo that rebuilds my lab data system on synthetic data, plus one piece of ML I'd add today, designed around the company's confidentiality: nothing copied, no names, no real data. Planning first (private); the repo is a candidate for Spider 2.0-Lite's flex slot, decided after the requirements report.
+4. **The lab story.** A repo that rebuilds my lab data system on synthetic data, plus one piece of ML I'd add today, designed around the company's confidentiality: nothing copied, no names, no real data. Planning first (private); the repo is a candidate for the Mar 29 flex slot, decided after the requirements report.
 5. **Refresh quarterly**, not continuously.
 
 ### What Scout's data can and can't tell me (checked Dec 2)
@@ -85,7 +85,7 @@ That isn't a reason to walk away from those jobs. It's a reason to plan.
 - **Domain (lab, scientific, manufacturing): the weak spot.** Employers' own career sites, where those employers most likely post, almost never come with a description, and the title search may miss domain roles entirely. So **a low domain count is a lower bound, not proof that there's no demand.**
 - **How years are counted:** each job by its highest required minimum (ranges by their low end), with preferred years reported separately, plus flags for "related field / equivalent" and "degree substitute." I hand-check 30 jobs, and the rule has to match my reading on at least 27.
 
-**Open, to settle before March:** the Mar 29 flex decision (Spider 2.0-Lite or the lab repo) leans on the domain question, which Scout answers least well. Either (a) let it also rest on what Scout measures well, such as how many jobs accept "related field / equivalent" experience and how often SQL and data-quality work come up, or (b) treat the domain count as a lower bound and decide on judgement.
+**Open, to settle before March:** the Mar 29 flex decision (the lab repo, or more Spider and Jack's recruiter side) leans on the domain question, which Scout answers least well. Either (a) let it also rest on what Scout measures well, such as how many jobs accept "related field / equivalent" experience and how often SQL and data-quality work come up, or (b) treat the domain count as a lower bound and decide on judgement.
 
 ### Where it lives (decided Dec 2)
 
@@ -98,15 +98,16 @@ That isn't a reason to walk away from those jobs. It's a reason to plan.
 
 ## 3. Order to fall 2027
 
-About 30 weeks × 3 hours ≈ 90 hours of BaseAgent sessions to June 30. Two sessions a week go to the current task, one to my self-interview or to checking BaseAgent changes.
+About 30 weeks × 3 hours ≈ 90 hours of BaseAgent sessions to June 30 (updated Dec 12: DABStep is ahead of plan, so Spider moves earlier). Two sessions a week go to the current task, one to my self-interview or to checking BaseAgent changes.
 
 | Dates | Task | Weeks | Status |
 | --- | --- | --- | --- |
 | Now (weeks) | Rework the three 11-768 notebooks, build the cloud-walker notebook (the 124M model and SST-5 are done, Dec 6) | — | committed |
-| Nov 30 – Dec 13 | Close the card-classifier task: last harness fixes, one confirming run, its `showcase/` folder | 2 | committed |
-| Dec 14 – Jan 24 | Kaggle Playground Series (the tabular episode open then). Over the holidays the agent's benchmark batch runner gets built | 6 | committed |
-| Jan 25 – Mar 28 | DABStep: dev baseline → failure categories → skills → harness v2 → leaderboard submission | 9 | committed |
-| Mar 29 – May 2 | Spider 2.0-Lite, SQLite part (or the lab repo, decided after Scout's requirements report) | 5 | flex |
+| Nov 30 – Dec 5 | Close the card-classifier task: last harness fixes, one confirming run, its `showcase/` folder | 1 | done |
+| Dec 8 – Dec 23 | DABStep: baseline and three improvement rounds (51% → 77%), a review of the agent's step-by-step logs, then v4 and a repeat run to measure the noise. Started early when Kaggle Playground was dropped | 2.5 | committed |
+| Dec 24 – Jan 17 | DABStep write-up: walkthrough notebook, "What I learned", READMEs in my own words | 3.5 | committed |
+| Jan 18 – Mar 28 | Spider 2.0-Lite, SQLite part, with a SQLite MCP server (schema search and read-only queries) | 10 | committed |
+| Mar 29 – May 2 | Flex: the lab repo, or more Spider and Jack's recruiter side, decided after Scout's requirements report | 5 | flex |
 | May 3 – Jun 30 | Deploy, monitor and A/B test (MLIP materials); Jack's recruiter side; public URL by June 30 | 8 | committed |
 | Jul – Aug | Buffer, public posts and a portfolio pass, before applications open | — | |
 
