@@ -18,7 +18,8 @@ This repository collects my machine learning study notebooks, progress, and refl
 
 - Done (Dec 13): DABStep closed after five versions, 51.1% → 79.3% (mean of two runs), with its walkthrough notebook and `showcase/` folder in BaseAgent. Left for me: "What I learned" (§13 of the walkthrough) in my own words.
 - Done (Dec 6): finished the 124M model and SST-5, so the CS336 repo is complete; GPT-2 XL (its Track 3) is paused.
-- 11-768 walkthrough notebooks: A2 (Dec 8) and A1 (Dec 12) are reworked. Left: A3 and a cloud-walker notebook.
+- Now in BaseAgent: Spider 2.0-Lite (SQLite part) starts this week, with "What I learned" written alongside. When DABStep's new version is released, Jack-v5 runs on it unchanged first, then improvement rounds.
+- Modal track (2 h a week, separate from BaseAgent): the A3 notebook first, then SmolOCR. A2 (Dec 8) and A1 (Dec 12) notebooks are already reworked.
 - Scout: finish Phase 4 (the relevance rules switched over Dec 7, task 0004 merged Dec 11), then Phase 5, a **requirements report** on Scout's postings, results by Mar 15 (see [section 2](#2-turning-scouts-output-into-evidence)).
 - Lab experience: fill in the private inventory of what I did, read my employment agreement, draft the resume bullets. No repo yet.
 
@@ -99,20 +100,26 @@ That isn't a reason to walk away from those jobs. It's a reason to plan.
 
 ## 3. Order to fall 2027
 
-About 30 weeks × 3 hours ≈ 90 hours of BaseAgent sessions to June 30 (updated Dec 13: DABStep closed after five versions, well ahead of plan; Spider moved earlier on Dec 12). Two sessions a week go to the current task, one to my self-interview or to checking BaseAgent changes.
+About 30 weeks × 3 hours ≈ 90 hours of BaseAgent sessions to June 30, plus 2 hours a week on a separate Modal track (updated Dec 13: DABStep closed after five versions, well ahead of plan, so Spider starts now instead of Jan 18). Two BaseAgent sessions a week go to the current task, one to my self-interview or to checking BaseAgent changes.
 
 | Dates | Task | Weeks | Status |
 | --- | --- | --- | --- |
-| Now (weeks) | Rework the A3 notebook and build the cloud-walker notebook (A2 reworked Dec 8, A1 Dec 12; the 124M model and SST-5 are done, Dec 6) | — | committed |
 | Nov 30 – Dec 5 | Close the card-classifier task: last harness fixes, one confirming run, its `showcase/` folder | 1 | done |
 | Dec 8 – Dec 13 | DABStep: five versions and seven full runs, 51.1% → 79.3% (mean of two runs); a review of the agent's step-by-step logs, repeat runs to measure the noise, the walkthrough notebook and the `showcase/` folder. Started early when Kaggle Playground was dropped | 1 | done |
-| Dec 14 – Jan 17 | DABStep write-up, the part only I can do: "What I learned" (§13 of the walkthrough) and READMEs in my own words | 5 | committed |
-| Jan 18 – Mar 28 | Spider 2.0-Lite, SQLite part, with a SQLite MCP server (schema search and read-only queries) | 10 | committed |
+| Dec 14 – Mar 28 | Spider 2.0-Lite, SQLite part, with a SQLite MCP server (schema search and read-only queries). In December, alongside: the DABStep write-up only I can do, "What I learned" (§13 of the walkthrough) and READMEs in my own words | 15 | committed |
+| When released | DABStep's new version: run Jack-v5 unchanged first, as an honest score on unseen questions; then improvement rounds on the data analyst, using the same loop | — | committed |
 | Mar 29 – May 2 | Flex: the lab repo, or more Spider and Jack's recruiter side, decided after Scout's requirements report | 5 | flex |
 | May 3 – Jun 30 | Deploy, monitor and A/B test (MLIP materials); Jack's recruiter side; public URL by June 30 | 8 | committed |
 | Jul – Aug | Buffer, public posts and a portfolio pass, before applications open | — | |
 
-Alongside the BaseAgent sessions: Scout Phase 4, then Phase 5 (the requirements report, results by Mar 15) and, in December, the lab inventory and resume bullets.
+**Modal track, 2 hours a week** (both use Modal, so they share the setup):
+
+| Order | Task | Status |
+| --- | --- | --- |
+| 1 | Rework the A3 walkthrough notebook, re-learning the Modal setup by explaining it (A2 reworked Dec 8, A1 Dec 12) | committed |
+| 2 | SmolOCR, from Phase 0 (setup) to the first paid runs, budget cap USD 350 | committed |
+
+Also alongside the BaseAgent sessions: Scout Phase 4, then Phase 5 (the requirements report, results by Mar 15) and, in December, the lab inventory and resume bullets.
 
 Every task gets its own folder in [`showcase/`](https://github.com/xqzr2000/Russells_BaseAgent) in the BaseAgent repo: what the task was, what we built so the agent could do it, and the results, with a build log that links them all.
 
