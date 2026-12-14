@@ -18,7 +18,8 @@ This repository collects my machine learning study notebooks, progress, and refl
 
 - Done (Dec 13): DABStep closed after five versions, 51.1% → 79.3% (mean of two runs), with its walkthrough notebook and `showcase/` folder in BaseAgent. Left for me: "What I learned" (§13 of the walkthrough) in my own words.
 - Done (Dec 6): finished the 124M model and SST-5, so the CS336 repo is complete; GPT-2 XL (its Track 3) is paused.
-- 11-768 walkthrough notebooks: A2 (Dec 8) and A1 (Dec 12) are reworked. Left: A3 and a cloud-walker notebook.
+- Now in BaseAgent: Spider 2.0-Lite (SQLite part) starts this week, with "What I learned" written alongside. After Spider: DABStep's new version (Jack-v5 unchanged first, then improvement rounds). Its release date isn't known, so a Kaggle Playground competition fills the wait.
+- Modal track (2 h a week, separate from BaseAgent): the A3 notebook first, then SmolOCR. Each gets its own cloud-walker notebook, because renting Modal GPUs is experience I want employers to see. A2 (Dec 8) and A1 (Dec 12) notebooks are already reworked.
 - Scout: finish Phase 4 (the relevance rules switched over Dec 7, task 0004 merged Dec 11), then Phase 5, a **requirements report** on Scout's postings, results by Mar 15 (see [section 2](#2-turning-scouts-output-into-evidence)).
 - Lab experience: fill in the private inventory of what I did, read my employment agreement, draft the resume bullets. No repo yet.
 
@@ -40,7 +41,7 @@ Lower priority: supervised fine-tuning for generation, or DPO (A3 used RL only, 
 - **DABStep (done Dec 13: 51.1% → 79.3% over five versions, [showcase](https://github.com/xqzr2000/Russells_BaseAgent/tree/main/showcase/02-dabstep)):** a multistep data-analysis agent benchmark with 450 questions in easy and hard settings. It tests multi-step reasoning over mixed inputs: unstructured documents, lookup tables, and schema metadata. Iterate on the dev split locally, then submit to the leaderboard.
 - **Spider 2.0-Lite (committed, moved earlier):** a text-to-SQL benchmark with 547 realistic examples across BigQuery, Snowflake, and SQLite databases. Only the SQLite part (135 examples over 30 databases), so no cloud warehouse accounts are needed, and the gold results of all 135 are published, so every example can be scored locally (checked Dec 12). Retrieval comes in naturally, because the agent has to find the right tables and columns. DABStep finished early (closed Dec 13), so Spider gets its own slot from Jan 18. If time runs short, this is still the first thing to shrink.
 
-**2. Kaggle: one Playground Series competition** *(dropped Dec 8: starting from the Kaggle page needs a browser, and browsing costs too many tokens on a paid API; the card classifier stays as the Kaggle work)*. Kaggle is the reputation a data science major is expected to have, so it stays in the plan. One live tabular competition with a real leaderboard, done well: a fixed CV split, a baseline, one idea per experiment with its CV score, and a final submission. The same agent does it with me (it runs the stages, I review and submit by hand), so it also tests the harness on a classic DS task before the benchmarks. It comes after the card-classifier task in BaseAgent, a Kaggle image dataset that I used to build up the agent's harness.
+**2. Kaggle: one Playground Series competition** *(dropped Dec 8, back Dec 13: it fills the time between Spider and DABStep's new version, whose release date isn't known. Why it was dropped still needs an answer before it starts: starting from the Kaggle page needs a browser, and browsing costs too many tokens on a paid API)*. Kaggle is the reputation a data science major is expected to have, so it stays in the plan. One live tabular competition with a real leaderboard, done well: a fixed CV split, a baseline, one idea per experiment with its CV score, and a final submission. The same agent does it with me (it runs the stages, I review and submit by hand), so it also tests the harness on a classic DS task before the benchmarks. It comes after the card-classifier task in BaseAgent, a Kaggle image dataset that I used to build up the agent's harness.
 
 **3. CMU 17-645, Machine Learning in Production.** This fills gap 3.
 - It covers building, deploying, assuring, and maintaining software products with machine-learned models, from classic ML to LLMs to AI agents. Slides and assignments are on GitHub under a Creative Commons license.
@@ -86,7 +87,7 @@ That isn't a reason to walk away from those jobs. It's a reason to plan.
 - **Domain (lab, scientific, manufacturing): the weak spot.** Employers' own career sites, where those employers most likely post, almost never come with a description, and the title search may miss domain roles entirely. So **a low domain count is a lower bound, not proof that there's no demand.**
 - **How years are counted:** each job by its highest required minimum (ranges by their low end), with preferred years reported separately, plus flags for "related field / equivalent" and "degree substitute." I hand-check 30 jobs, and the rule has to match my reading on at least 27.
 
-**Open, to settle before March:** the Mar 29 flex decision (the lab repo, or more Spider and Jack's recruiter side) leans on the domain question, which Scout answers least well. Either (a) let it also rest on what Scout measures well, such as how many jobs accept "related field / equivalent" experience and how often SQL and data-quality work come up, or (b) treat the domain count as a lower bound and decide on judgement.
+**Open, to settle before March:** the Mar 29 flex decision (how much of the slot goes to the lab repo) leans on the domain question, which Scout answers least well. Either (a) let it also rest on what Scout measures well, such as how many jobs accept "related field / equivalent" experience and how often SQL and data-quality work come up, or (b) treat the domain count as a lower bound and decide on judgement.
 
 ### Where it lives (decided Dec 2)
 
@@ -99,20 +100,27 @@ That isn't a reason to walk away from those jobs. It's a reason to plan.
 
 ## 3. Order to fall 2027
 
-About 30 weeks × 3 hours ≈ 90 hours of BaseAgent sessions to June 30 (updated Dec 13: DABStep closed after five versions, well ahead of plan; Spider moved earlier on Dec 12). Two sessions a week go to the current task, one to my self-interview or to checking BaseAgent changes.
+About 30 weeks × 3 hours ≈ 90 hours of BaseAgent sessions to June 30, plus 2 hours a week on a separate Modal track (updated Dec 13: DABStep closed after five versions, well ahead of plan, so Spider starts now instead of Jan 18). Two BaseAgent sessions a week go to the current task, one to my self-interview or to checking BaseAgent changes.
 
 | Dates | Task | Weeks | Status |
 | --- | --- | --- | --- |
-| Now (weeks) | Rework the A3 notebook and build the cloud-walker notebook (A2 reworked Dec 8, A1 Dec 12; the 124M model and SST-5 are done, Dec 6) | — | committed |
 | Nov 30 – Dec 5 | Close the card-classifier task: last harness fixes, one confirming run, its `showcase/` folder | 1 | done |
 | Dec 8 – Dec 13 | DABStep: five versions and seven full runs, 51.1% → 79.3% (mean of two runs); a review of the agent's step-by-step logs, repeat runs to measure the noise, the walkthrough notebook and the `showcase/` folder. Started early when Kaggle Playground was dropped | 1 | done |
-| Dec 14 – Jan 17 | DABStep write-up, the part only I can do: "What I learned" (§13 of the walkthrough) and READMEs in my own words | 5 | committed |
-| Jan 18 – Mar 28 | Spider 2.0-Lite, SQLite part, with a SQLite MCP server (schema search and read-only queries) | 10 | committed |
-| Mar 29 – May 2 | Flex: the lab repo, or more Spider and Jack's recruiter side, decided after Scout's requirements report | 5 | flex |
+| Dec 14 – Mar 28 | Spider 2.0-Lite, SQLite part, with a SQLite MCP server (schema search and read-only queries). In December, alongside: the DABStep write-up only I can do, "What I learned" (§13 of the walkthrough) and READMEs in my own words | 15 | committed |
+| When released | DABStep's new version: run Jack-v5 unchanged first, as an honest score on unseen questions; then improvement rounds on the data analyst, using the same loop | — | committed |
+| Mar 29 – May 2 | After Spider: DABStep's new version when it's released (Jack-v5 unchanged first, then improvement rounds), with a Kaggle Playground competition until then. The lab repo stays a candidate for part of this slot, decided after Scout's requirements report | 5 | committed / flex |
 | May 3 – Jun 30 | Deploy, monitor and A/B test (MLIP materials); Jack's recruiter side; public URL by June 30 | 8 | committed |
 | Jul – Aug | Buffer, public posts and a portfolio pass, before applications open | — | |
 
-Alongside the BaseAgent sessions: Scout Phase 4, then Phase 5 (the requirements report, results by Mar 15) and, in December, the lab inventory and resume bullets.
+**Modal track, 2 hours a week** (both use Modal, so they share the setup):
+
+| Order | Task | Status |
+| --- | --- | --- |
+| 1 | Rework the A3 walkthrough notebook, re-learning the Modal setup by explaining it (A2 reworked Dec 8, A1 Dec 12) | committed |
+| 2 | A3's cloud-walker notebook, from the Modal journals (A3, and CS336's) | committed |
+| 3 | SmolOCR, from Phase 0 (setup) to the first paid runs, budget cap USD 350, ending with its own cloud-walker notebook | committed |
+
+Also alongside the BaseAgent sessions: Scout Phase 4, then Phase 5 (the requirements report, results by Mar 15) and, in December, the lab inventory and resume bullets.
 
 Every task gets its own folder in [`showcase/`](https://github.com/xqzr2000/Russells_BaseAgent) in the BaseAgent repo: what the task was, what we built so the agent could do it, and the results, with a build log that links them all.
 
