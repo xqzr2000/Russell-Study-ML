@@ -10,6 +10,11 @@ This repository collects my machine learning study notebooks, progress, and refl
 - [Token Monster](Token_Monster_Notes_first_half.ipynb)
 - [Understanding Mario](understanding_Mario_first_half.ipynb)
 
+## Project reflections
+
+- [Mario_Ops — So Many First Times](Project_Reflections/Mario_Ops.md) — my first reinforcement learning project, from Colab and AWS to agent-harness experiments and the decision to call it complete.
+- [All reflections](Project_Reflections/README.md)
+
 ---
 
 > Agent, please keep me on a plan!
