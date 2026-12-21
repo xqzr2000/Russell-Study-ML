@@ -19,11 +19,14 @@ This repository collects my machine learning study notebooks, progress, and refl
 
 > Agent, please keep me on a plan!
 
-## 0. On my deck (Dec-13-2026)
+## 0. On my deck (Dec-20-2026)
 
+- Done (Dec 20): CS336 Track 3, restarted Dec 19 and finished in one 24-hour push. A 1.38B model trained from random weights on 8×H100s reached DCLM CORE 0.2584, level with GPT-2 XL's 0.2565. After SFT and DPO, both chat models are on [Hugging Face](https://huggingface.co/xqzr200/Llama-CS336-Track3-1.4B-SFT), for USD 156.10 on Modal. The CS336 repo is now complete with all three tracks: learn, practice, challenge.
+- Done (Dec 20): first self-hosted Qwen4-35B-A3B on a Colab A100 (Ollama + Gradio). Track 3 already covered download-load-chat, so the [repo](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100) moved from "fit it on an L4" to learning sparse MoE and hybrid attention. The architecture studies are planned.
+- Done (Dec 18): Mario_Ops called complete, with its [reflection](Project_Reflections/Mario_Ops.md).
 - Done (Dec 13): DABStep closed after five versions, 51.1% → 79.3% (mean of two runs), with its walkthrough notebook and `showcase/` folder in BaseAgent. Left for me: "What I learned" (§13 of the walkthrough) in my own words.
-- Done (Dec 6): finished the 124M model and SST-5, so the CS336 repo is complete; GPT-2 XL (its Track 3) is paused.
-- Now in BaseAgent: Spider 2.0-Lite (SQLite part) starts this week, with "What I learned" written alongside. After Spider: DABStep's new version (Jack-v5 unchanged first, then improvement rounds). Its release date isn't known, so a Kaggle Playground competition fills the wait.
+- Done (Dec 6): finished the 124M model and SST-5, so the CS336 repo is complete; GPT-2 XL (its Track 3) was paused that day, then restarted Dec 19 (above).
+- Now in BaseAgent: Spider 2.0-Lite (SQLite part) is under way: rounds v2–v4 and a read-only SQLite MCP round by Dec 19, with "What I learned" written alongside. After Spider: DABStep's new version (Jack-v5 unchanged first, then improvement rounds). Its release date isn't known, so a Kaggle Playground competition fills the wait.
 - Modal track (2 h a week, separate from BaseAgent): the A3 notebook first, then SmolOCR. Each gets its own cloud-walker notebook, because renting Modal GPUs is experience I want employers to see. A2 (Dec 8) and A1 (Dec 12) notebooks are already reworked.
 - Scout: finish Phase 4 (the relevance rules switched over Dec 7, task 0004 merged Dec 11), then Phase 5, a **requirements report** on Scout's postings, results by Mar 15 (see [section 2](#2-turning-scouts-output-into-evidence)).
 - Lab experience: fill in the private inventory of what I did, read my employment agreement, draft the resume bullets. No repo yet.
@@ -38,7 +41,7 @@ My four projects cover how an LLM is **made** (pretraining), **driven** (harness
 2. **Retrieval and memory.** None of them does RAG, embeddings or search. Most real agents need to find information before they reason over it.
 3. **Production.** I've used Docker and Modal, but haven't deployed a service, monitored it, or run an A/B test on it. A/B testing especially is core data science, and interviewers will ask about it.
 
-Lower priority: supervised fine-tuning for generation, or DPO (A3 used RL only, and CS336's SST-5 experiment fine-tuned a classifier), and multi-agent frameworks or MCP.
+Lower priority: multi-agent frameworks. (Supervised fine-tuning for generation and DPO were on this list until CS336 Track 3 did both on Dec 20; MCP until Spider's SQLite MCP server on Dec 19.)
 
 ### Assignments and projects that fill them
 
@@ -55,7 +58,7 @@ Lower priority: supervised fine-tuning for generation, or DPO (A3 used RL only, 
 
 Plan: deploy the data agent from project 1, monitor it, and run my own A/B test of two harness versions on the same DABStep questions. The deployed agent is also Jack at his public URL.
 
-**4. Optional: CS336 Assignment 5.** It rounds out post-training: supervised fine-tuning, expert iteration, GRPO and variants, RL on Qwen 2.5 Math 1.5B to improve MATH, plus an optional Part 2 on safety alignment such as DPO. It overlaps a lot with A3's GRPO, so only if there's time.
+**4. Optional: CS336 Assignment 5.** It rounds out post-training: supervised fine-tuning, expert iteration, GRPO and variants, RL on Qwen 2.5 Math 1.5B to improve MATH, plus an optional Part 2 on safety alignment such as DPO. It overlaps a lot with A3's GRPO and with Track 3's SFT and DPO, so only if there's time.
 
 Considered and not used: Stanford CS329Z covers RAG, memory and multi-agent systems, but only the assignment descriptions are public; the starter code is not.
 
@@ -124,6 +127,8 @@ About 30 weeks × 3 hours ≈ 90 hours of BaseAgent sessions to June 30, plus 2 
 | 1 | Rework the A3 walkthrough notebook, re-learning the Modal setup by explaining it (A2 reworked Dec 8, A1 Dec 12) | committed |
 | 2 | A3's cloud-walker notebook, from the Modal journals (A3, and CS336's) | committed |
 | 3 | SmolOCR, from Phase 0 (setup) to the first paid runs, budget cap USD 350, ending with its own cloud-walker notebook | committed |
+
+Not on this track but also on Modal: CS336 Track 3 (Dec 19–20, USD 156.10 of its own USD 300 cap). Its journal, `cloud-walker-Modal.md` in the CS336 repo, feeds the cloud-walker notebooks too.
 
 Also alongside the BaseAgent sessions: Scout Phase 4, then Phase 5 (the requirements report, results by Mar 15) and, in December, the lab inventory and resume bullets.
 
