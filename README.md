@@ -19,7 +19,7 @@ This repository collects my machine learning study notebooks, progress, and refl
 
 > Agent, please keep me on a plan!
 
-## 0. On my deck (Dec-20-2026)
+## 0. On my deck (Dec-21-2026)
 
 - Done (Dec 20): CS336 Track 3, restarted Dec 19 and finished in one 24-hour push. A 1.38B model trained from random weights on 8×H100s reached DCLM CORE 0.2584, level with GPT-2 XL's 0.2565. After SFT and DPO, both chat models are on [Hugging Face](https://huggingface.co/xqzr200/Llama-CS336-Track3-1.4B-SFT), for USD 156.10 on Modal. The CS336 repo is now complete with all three tracks: learn, practice, challenge.
 - Done (Dec 20): first self-hosted Qwen4-35B-A3B on a Colab A100 (Ollama + Gradio). Track 3 already covered download-load-chat, so the [repo](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100) moved from "fit it on an L4" to learning sparse MoE and hybrid attention. The architecture studies are planned.
@@ -28,6 +28,7 @@ This repository collects my machine learning study notebooks, progress, and refl
 - Done (Dec 6): finished the 124M model and SST-5, so the CS336 repo is complete; GPT-2 XL (its Track 3) was paused that day, then restarted Dec 19 (above).
 - Now in BaseAgent: Spider 2.0-Lite (SQLite part) is under way: rounds v2–v4 and a read-only SQLite MCP round by Dec 19, with "What I learned" written alongside. After Spider: DABStep's new version (Jack-v5 unchanged first, then improvement rounds). Its release date isn't known, so a Kaggle Playground competition fills the wait.
 - Modal track (2 h a week, separate from BaseAgent): the A3 notebook first, then SmolOCR. Each gets its own cloud-walker notebook, because renting Modal GPUs is experience I want employers to see. A2 (Dec 8) and A1 (Dec 12) notebooks are already reworked.
+- [SideKick](https://github.com/xqzr2000/YouTube-SideKick): stage 1, the YouTube recommender, is done, and I stopped collecting my own data (Dec 21) because I use YouTube too rarely. Now, about 2 h a week until Jan 11: the [SQL practice notebook](https://github.com/xqzr2000/YouTube-SideKick/blob/main/notebooks/practice/SideKick_SQL_01.ipynb) and its report, written by me. After that: the [public benchmark](https://github.com/xqzr2000/YouTube-SideKick/blob/main/docs/benchmark-plan.md), MIND-small first, then KuaiRec.
 - Scout: finish Phase 4 (the relevance rules switched over Dec 7, task 0004 merged Dec 11), then Phase 5, a **requirements report** on Scout's postings, results by Mar 15 (see [section 2](#2-turning-scouts-output-into-evidence)).
 - Lab experience: fill in the private inventory of what I did, read my employment agreement, draft the resume bullets. No repo yet.
 
@@ -130,6 +131,14 @@ About 30 weeks × 3 hours ≈ 90 hours of BaseAgent sessions to June 30, plus 2 
 
 Not on this track but also on Modal: CS336 Track 3 (Dec 19–20, USD 156.10 of its own USD 300 cap). Its journal, `cloud-walker-Modal.md` in the CS336 repo, feeds the cloud-walker notebooks too.
 
+**SideKick, about 2 hours a week** (added Dec 21):
+
+| Order | Task | Status |
+| --- | --- | --- |
+| 1 | SQL report on synthetic panel events, by Jan 11 | committed |
+| 2 | MIND-small benchmark, after Jan 11: how much training data does a learned ranker need to beat a fixed score? | planned |
+| 3 | The same comparison on KuaiRec | planned |
+
 Also alongside the BaseAgent sessions: Scout Phase 4, then Phase 5 (the requirements report, results by Mar 15) and, in December, the lab inventory and resume bullets.
 
 Every task gets its own folder in [`showcase/`](https://github.com/xqzr2000/Russells_BaseAgent) in the BaseAgent repo: what the task was, what we built so the agent could do it, and the results, with a build log that links them all.
@@ -148,7 +157,7 @@ I start and drive these projects, and I go back and forth with the agent a lot a
 
 ### Where writing code myself still matters
 
-- **Data science interviews.** These usually include live SQL, pandas and statistics with no AI help. That's my home domain, it's tested directly, and it's where getting stuck would cost me an offer. A small separate practice track, 20–30 minutes a few times a week, does more for the hiring goal than hand-writing LLM code.
+- **Data science interviews.** These usually include live SQL, pandas and statistics with no AI help. That's my home domain, it's tested directly, and it's where getting stuck would cost me an offer. A small separate practice track, 20–30 minutes a few times a week, does more for the hiring goal than hand-writing LLM code. SideKick's SQL practice notebook is the first piece of it.
 - **Debugging when the agent goes in circles.** I've done this well already: I caught the dead-server retry loop in A1 and the stalls in A3. Reading code and diagnosing failures is part of the whole project experience.
 
 The split: **agents write the LLM and agent code, I own the decisions and the checks, and I keep my data science fundamentals sharp by hand.** That's the do-it-all profile: I design the experiments and judge the results, and agents build what I specify.
