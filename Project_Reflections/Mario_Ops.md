@@ -156,7 +156,7 @@ It also changed how I approach technical work. I became more comfortable underst
 
 This is where I began moving from **studying machine learning** toward **engineering data science and AI systems**.
 
-I want to bring those lessons into the rest of my portfolio: applied data science, useful agents, measurable outcomes, and systems I can explain honestly to future employers—including EA, Amazon, and health authorities.
+I want to bring those lessons into the rest of my portfolio: applied data science, useful agents, measurable outcomes, and systems I can explain honestly to future employers.
 
 The code and experiment records belong in Mario_Ops. This reflection belongs with my learning notes, so I can return to it, revise it, and compare it with what I learn next.
 
