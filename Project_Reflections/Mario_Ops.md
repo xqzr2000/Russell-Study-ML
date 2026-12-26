@@ -20,6 +20,20 @@ I learned why the target network, replay buffer, action choices, rewards, and ex
 
 That was my first shift in perspective: **from recognizing patterns in data to learning decisions through interaction with an environment.**
 
+### Before the first flag
+
+I recommended the PyTorch Mario tutorial to my study group, and then we found it didn't work. I started fixing it little by little around May, and kept track in a notebook so the group could follow. That became [Understanding Mario](../understanding_Mario_first_half.ipynb).
+
+First I had to get the game running on my own PC. I fixed gym and learned to pin library versions with pip. The first failure we ran into was a mismatch in the inputs. The NES has 256 possible button combinations, and a wrapper cuts them down to a small set, such as 7, 5 or the tutorial's 2. The network needs exactly one output for each. When the two didn't match, the program crashed. So I explained the sets in the notebook, and made my own set of 3.
+
+I took the tutorial's agent apart and rebuilt it one class at a time, to learn subclassing in PyTorch. That work is in the notebooks. Where it turns into standalone `.py` files, ChatGPT wrote them.
+
+Then Colab kept crashing during training. I thought the T4 was too weak. I didn't even know how to check Colab's stats. When I learned how, I saw the T4 was idle most of the time and the system RAM was full. I talked the code through with ChatGPT, and we changed the saved frames from floats to integers, a quarter of the size. That kept the project alive. It also showed me the real bottleneck was the game simulation, which led to the 64-vCPU plan for AWS.
+
+Even keeping a run alive for 10 hours was something to learn: `caffeinate -i` on a Mac, a looping video on Windows.
+
+In July, Mario reached the flag. I call that notebook the first half. The second half became my Cloud-Walker series.
+
 ## 2. The first flag was already enough
 
 Getting the tutorial to run and getting Mario to learn turned out to be very different problems.
