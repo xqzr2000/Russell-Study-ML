@@ -12,4 +12,4 @@ They are living drafts. I expect to return to them as my understanding develops.
 ## Related notes
 
 - [Understanding Mario — original learning notebook](../understanding_Mario_first_half.ipynb)
-- [Study notes and portfolio plan](../README.md)
+- [Study notes and project status](../README.md)
