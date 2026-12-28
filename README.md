@@ -21,7 +21,7 @@ Most notebooks are dated by entry, so they also show the order I learned things 
 
 ## Where the projects stand
 
-*Updated December 26, 2026.*
+*Updated December 27, 2026.*
 
 | Project | What I'm learning from it | Status |
 | --- | --- | --- |
@@ -29,15 +29,16 @@ Most notebooks are dated by entry, so they also show the order I learned things 
 | [Stanford CS336 Llama Adaptation](https://github.com/xqzr2000/Stanford-CS336-Llama-Adaptation) | Training language models from random weights, up to 1.38B parameters | Complete, all three tracks |
 | [Qwen4-35B-A3B on Colab A100](https://github.com/xqzr2000/Qwen4-35B-A3B-Colab-A100) | Mixture of experts, hybrid attention and inference memory | Complete, v1.0.0 |
 | CMU 11-768 assignments [1](https://github.com/xqzr2000/cmu-11-768-assignment-1), [2](https://github.com/xqzr2000/cmu-11-768-assignment-2) and [3](https://github.com/xqzr2000/cmu-11-768-assignment-3) | Building an agent sandbox, evaluating agents, and training one with reinforcement learning | Experiments complete |
-| [Russell's BaseAgent](https://github.com/xqzr2000/Russells_BaseAgent) | Making a data-analysis agent reliable | DABStep and Spider 2.0-Lite closed. Next: a Kaggle Playground competition |
+| [Lab data pipeline](https://github.com/xqzr2000/lab-data-pipeline) | Lab data in PostgreSQL: validation, quality control and reporting | First version working on synthetic data; scope refinement in progress |
+| [Russell's BaseAgent](https://github.com/xqzr2000/Russells_BaseAgent) | Making a data-analysis agent reliable | DABStep, Spider 2.0-Lite and lessons closed. Next: teaching the analyst lab judgment |
 | [YouTube-SideKick](https://github.com/xqzr2000/YouTube-SideKick) | Recommendation, labelling and product analytics | Recommender done. SQL analysis in progress |
 | [Russell's Scout](https://github.com/xqzr2000/russells-scout) | Running a data pipeline unattended | Running on timers, phase 4 of 6 |
-| [Lab data pipeline](https://github.com/xqzr2000/lab-data-pipeline) | Lab data in PostgreSQL: validation, quality control and reporting | First version in progress |
-| [SmolOCR](https://github.com/xqzr2000/Russells_SmolOCR) | How a language model learns to see | Baselines and data checks done, not trained yet |
+| [Ask Jack](https://xqzr2000.github.io/ask-jack/) | Turning project evidence into quick, grounded visual cards | Live on GitHub Pages (3 projects); adding new cards paused |
+| [SmolOCR](https://github.com/xqzr2000/Russells_SmolOCR) | How a language model learns to see | Baselines and data checks done; on hold |
 
 Together they cover how a language model is **made** (pretraining), **driven** (the harness around it), **judged** (evaluation) and **improved** (post-training).
 
-**What I want to learn next:** retrieval, so an agent can find information before it reasons over it; and production, meaning a service that is deployed, monitored and A/B tested.
+**What I want to learn next:** regulated lab data pipelines, SQL and BI reporting on real public datasets, and measuring what domain judgment adds to an analytical agent.
 
 ## "No, seriously, did you write the code?"
 
