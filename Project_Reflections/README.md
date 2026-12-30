@@ -8,6 +8,8 @@ They are living drafts. I expect to return to them as my understanding develops.
 
 1. [Mario_Ops — So Many First Times](Mario_Ops.md) · December 18, 2026  
    From learning Double DQN in Colab to a first AWS deployment and controlled experiments with a vision-model agent harness. Why I called the project complete.
+2. [Building for a World That Is Changing](Building_for_a_Changing_World.md) · December 30, 2026  
+   What an archived shopping app and a data-analysis agent taught me about what is worth building, what technical expertise can become, and working with a team of agents as "we".
 
 ## Related notes
 
