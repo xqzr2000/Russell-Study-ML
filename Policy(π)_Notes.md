@@ -40,6 +40,16 @@ Each job can be done in three ways:
 
 An LLM isn't a separate branch next to machine learning either. It is a neural network trained to predict the next token, so it sits inside ML. Hand-written rules are the part outside, because nothing in them is learned from data. What is new about the LLM is that one trained model can do either job when the prompt changes.
 
+### How we got here
+
+In traditional programming, an engineer writes the rules by hand: if this, then that. This works when the situations can be listed. As they multiply, or when the rule is hard to put into words, we use machine learning: a model learns the pattern from examples or rewards instead. Nobody can write the `if` that recognizes a cat in a photo.
+
+Early Siri and Alexa combined both. Machine learning worked out what you were asking for, but people had decided in advance which requests existed and what each one did. Outside that list, they seemed dumb. ([Amazon's paper on the Alexa Skills Kit](https://arxiv.org/abs/1711.00549) and [Jurafsky and Martin's chapter on these systems](https://web.stanford.edu/~jurafsky/slp3/K.pdf) describe the design.)
+
+Most of those models were narrow: one model for one job. An LLM is also a machine learning model, but it is pretrained on broad text, so one model can attempt many jobs from a prompt, from playing Mario to answering questions about a database. Attempting isn't the same as being reliable, so we still test it, and we still use rules where the situation is clear.
+
+Each step added a tool. It didn't replace the one before. BaseAgent uses an LLM to choose the next action and hand-written rules to check its answers (section 5).
+
 ---
 
 ## 2. The Lecture: Sentiment With and Without Learning
