@@ -1,4 +1,4 @@
-# Policy Notes: What Chooses the Next Action
+# Policy (π) Notes: What Chooses the Next Action
 
 *Written January 2, 2027. Checked against the Mario_Ops and BaseAgent repositories on the same day.*
 
