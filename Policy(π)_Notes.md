@@ -46,7 +46,7 @@ In traditional programming, an engineer writes the rules by hand: if this, then 
 
 Early Siri and Alexa combined both. Machine learning worked out what you were asking for, but people had decided in advance which requests existed and what each one did. Outside that list, they seemed dumb. ([Amazon's paper on the Alexa Skills Kit](https://arxiv.org/abs/1711.00549) and [Jurafsky and Martin's chapter on these systems](https://web.stanford.edu/~jurafsky/slp3/K.pdf) describe the design.)
 
-Most of those models were narrow: one model for one job. An LLM is also a machine learning model, but it is pretrained on broad text, so one model can attempt many jobs from a prompt, from playing Mario to answering questions about a database. Attempting isn't the same as being reliable, so we still test it, and we still use rules where the situation is clear.
+Most of those models were narrow: one model for one job. An LLM is also a machine learning model, but it is pretrained on broad text, so one model can attempt many jobs from a prompt, from playing Mario to answering questions about a database. Attempting isn't the same as being reliable, so we still test it, and we still use rules where the situation is clear. That testing is called evaluation, and it is a large part of AI engineering. In [CMU 11-768 Assignment 2](https://github.com/xqzr2000/cmu-11-768-assignment-2), I worked on a validator that judges an agent's charts, and measured how often the validator itself was right. Evaluation doesn't make an LLM more reliable on its own. It shows where the LLM fails, so we can fix that and measure again.
 
 Each step added a tool. It didn't replace the one before. BaseAgent uses an LLM to choose the next action and hand-written rules to check its answers (section 5).
 
