@@ -42,7 +42,7 @@ An LLM isn't a separate branch next to machine learning either. It is a neural n
 
 ### How we got here
 
-In traditional programming, an engineer writes the rules by hand: if this, then that. This works when the situations can be listed. As they multiply, or when the rule is hard to put into words, we use machine learning: a model learns the pattern from examples or rewards instead. Nobody can write the `if` that recognizes a cat in a photo.
+In traditional programming, an engineer writes the rules by hand: if this, then that. This works when the situations can be listed. As they multiply, or when the rule is hard to put into words, we use machine learning: a model learns the pattern from examples or rewards instead. Nobody can write the `if` that recognizes a cat in a photo, yet a CNN trained on enough labeled photos can do it very well.
 
 Early Siri and Alexa combined both. Machine learning worked out what you were asking for, but people had decided in advance which requests existed and what each one did. Outside that list, they seemed dumb. ([Amazon's paper on the Alexa Skills Kit](https://arxiv.org/abs/1711.00549) and [Jurafsky and Martin's chapter on these systems](https://web.stanford.edu/~jurafsky/slp3/K.pdf) describe the design.)
 
