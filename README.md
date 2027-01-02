@@ -14,6 +14,7 @@ Most notebooks are dated by entry, so they also show the order I learned things 
 | [APM notes](APM_Notes_on_Pause.ipynb) | Data mining and classical models: CRISP-DM, preprocessing, SMOTE, kNN and more. From May 2026 | On pause |
 | [Understanding Mario](understanding_Mario_first_half.ipynb) | A Double DQN taken apart and rebuilt one class at a time, with the game running on my own PC | First half |
 | [Post-training notes](Post_Training_Notes.md) | Comparing post-training across CS336 (SST-5, SFT, DPO), CMU 11-768 A3 (REINFORCE/GRPO LoRA RL) and SmolOCR's 3-part VLM setup. From December 2026 | Done |
+| [Policy notes](Policy_Notes.md) | What a policy is, with or without an LLM: rule-based sentiment from CMU 11-711, Mario's Double DQN and vision-model players, and BaseAgent's harness. From January 2027 | Done |
 
 ## Project reflections
 
